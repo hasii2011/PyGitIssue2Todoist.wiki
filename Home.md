@@ -10,7 +10,7 @@ Navigate to your Github account.  In the upper right-hand corner click on your G
 
 Github displays a new screen.  On the lower left-hand corder of the tab selections click on the *Developer settings* tab.  See the following figure
 
-![GithubPersonalSettingsPanel](images/GithubPersonalSettingsPanel.png)
+<kbd>![GithubPersonalSettingsPanel](images/GithubPersonalSettingsPanel.png)</kbd>
 
 You will see the following screen.  Click on the *Personal access tokens* option as indicated below.
 
