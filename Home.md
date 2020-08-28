@@ -4,7 +4,7 @@
 
 Navigate to your Github account.  In the upper right-hand corner click on your Github profile button.  Select the *Settings* menu option.  See the following figure
 
-![AccessGithubProfile](images/AccessGithubProfile.png)
+<kibd>![AccessGithubProfile](images/AccessGithubProfile.png)</kbd>
 
 
 
@@ -14,17 +14,17 @@ Github displays a new screen.  On the lower left-hand corder of the tab selectio
 
 You will see the following screen.  Click on the *Personal access tokens* option as indicated below.
 
-![GithubDeveloperSettings](images/GithubDeveloperSettings.png)
+<kbd>![GithubDeveloperSettings](images/GithubDeveloperSettings.png)</kbd>
 
 Click on the *Generate new token* button as indicated below.
 
-![GenerateNewToken](images/GenerateNewToken.png)
+<kbd>![GenerateNewToken](images/GenerateNewToken.png)</kbd>
 
 
 
 Enter an appropriate name in the text entry box depicted below.
 
-![NewPersonalTokenName](images/NewPersonalTokenName.png)
+<kbd>![NewPersonalTokenName](images/NewPersonalTokenName.png)</kbd>
 
 For the scopes select the following:
 
@@ -41,7 +41,7 @@ Once you click the *Generate token* button at the bottom of this page.
 
 Github generates a new token as displayed below.  Save this token via the copy to clipbard button.  You need it.  ;-)
 
-![NewPersonalAccessToken](images/NewPersonalAccessToken.png)
+<kbd>![NewPersonalAccessToken](images/NewPersonalAccessToken.png)</kbd>
 
 
 
@@ -53,7 +53,7 @@ In a web browser navigate to the following [URL](https://todoist.com/).  In the 
 
 
 
-![TodoistSettings](images/TodoistSettings.png)
+<kbd>![TodoistSettings](images/TodoistSettings.png)</kbd>
 
 
 
@@ -61,4 +61,4 @@ Next click on the *Integrations* options.  The *API token* is the big key at the
 
 
 
-![TodoistIntegrationsSetting](images/TodoistIntegrationsSetting.png)
+<kbd>![TodoistIntegrationsSetting](images/TodoistIntegrationsSetting.png)</kbd>
