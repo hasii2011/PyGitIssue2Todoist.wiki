@@ -1,6 +1,9 @@
 ## Major updates are:
 
 * Tasks, Milestones, and projects are updated if the already exist in your account
+* Usability update to allow multiple tasks from multiple project to be pushed to todoist
+* Running in latest python version and latest API versions
+* Usability updates to be more OS-X like
 
 ## Issue List
 
