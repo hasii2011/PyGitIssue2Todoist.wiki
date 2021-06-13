@@ -5,4 +5,4 @@
 
 You will see a dialog like this:
 
-<kibd>![AccessGithubProfile](images/TaskCreationError.png)</kbd>
+<kbd>![Task Creation Error](images/TaskCreationError.png)</kbd>
