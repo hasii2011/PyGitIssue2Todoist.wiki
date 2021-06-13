@@ -6,3 +6,6 @@
 You will see a dialog like this:
 
 <kbd>![Task Creation Error](images/TaskCreationError.png)</kbd>
+
+To fix this on OS X, manually delete <pre>${HOME}/.todoist-sync</pre>
+
