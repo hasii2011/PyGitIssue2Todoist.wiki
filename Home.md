@@ -1,4 +1,6 @@
-# How to use gittodoist
+# How to use gittodoistclone
+
+Go [here](https://github.com/hasii2011/gittodoistclone/wiki/How-to-use-gittodoistclone)
 
 # How to generate tokens
 
