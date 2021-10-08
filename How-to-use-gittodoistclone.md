@@ -4,5 +4,5 @@ The preferred way to use `gittodoistclone` is for a developer to group his/her i
 
 Via the user interface the developer selects which issues from which milestones he/she wants _cloned_ to [todoist](https://todoist.com/).
 
-If the developer does not want to do the above, `gittodoistclone` has an "_All_" category.  Selecting from "_All_" simply copies the tasks directly to the the newly created todoist project
+If the developer does not want to do the above, `gittodoistclone` has an _All_ category.  Selecting from _All_ simply copies the tasks directly to the the newly created todoist project
 
