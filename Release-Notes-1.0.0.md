@@ -8,7 +8,7 @@ Besides the above here are the additional updates
 - Usability updates
 - Updated the license to AGPL
 - Updated to Python 3.10.6
-- Updaed to wxPython 4.2
+- Updated to wxPython 4.2
 - Moved away from TravisCI to CircleCI
 
 
