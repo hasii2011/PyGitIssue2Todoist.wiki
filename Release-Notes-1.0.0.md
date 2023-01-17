@@ -1,6 +1,7 @@
 # PyGitIssue2Todoist
 
-There was a long lag time between releases (June 2022).  The motivation was to have a version that executed on the new M1 macOS  Ventura.  Additionally, the todoist team obsoleted  version 8.x of their API.  The new Python 9.x version was completely new and easier to use.
+There was a long lag time between releases (June 2022).  The motivation was to have a version that executed on the new M1 macOS  Ventura.  Additionally, the todoist team [obsoleted  version 8.x](https://developer.todoist.com/rest/v2/#migrating-from-v1) of their API.  The new Python 9.x version was completely new and easier to use.
+
 
 Besides the above here are the additional updates
 
