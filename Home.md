@@ -1,18 +1,18 @@
-# How to use gittodoistclone
+# How to use PyGitIssue2Todoist
 
-Go [here](https://github.com/hasii2011/gittodoistclone/wiki/How-to-use-gittodoistclone)
+Go [here](https://github.com/hasii2011/gittodoistclone/wiki/How-to-use-PyGitIssue2Todois)
 
 # How to generate tokens
 
-## Github
+## GitHub
 
-Navigate to your Github account.  In the upper right-hand corner click on your Github profile button.  Select the *Settings* menu option.  See the following figure
+Navigate to your GitHub account.  In the upper right-hand corner click on your GitHub profile button.  Select the *Settings* menu option.  See the following figure
 
 <kibd>![AccessGithubProfile](images/AccessGithubProfile.png)</kbd>
 
 
 
-Github displays a new screen.  On the lower left-hand corder of the tab selections click on the *Developer settings* tab.  See the following figure
+GitHub displays a new screen.  On the lower left-hand corder of the tab selections click on the *Developer settings* tab.  See the following figure
 
 <kbd>![GithubPersonalSettingsPanel](images/GithubPersonalSettingsPanel.png)</kbd>
 
