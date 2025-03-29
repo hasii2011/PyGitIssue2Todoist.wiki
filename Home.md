@@ -1,6 +1,6 @@
 # How to use PyGitIssue2Todoist
 
-Go [here](https://github.com/hasii2011/gittodoistclone/wiki/How-to-use-PyGitIssue2Todois)
+Go [here](https://github.com/hasii2011/gittodoistclone/wiki/How-to-use-PyGitIssue2Todoist)
 
 # How to generate tokens
 
@@ -65,4 +65,4 @@ Next click on the *Integrations* options.  The *API token* is the big key at the
 
 
 
-<kbd>![TodoistIntegrationsSetting](images/TodoistIntegrationsSetting.png)</kbd>
+<kbd>![TodoistIntegrationsSetting](images/TodoistIntegrationsSetting.png)</kbd>/
