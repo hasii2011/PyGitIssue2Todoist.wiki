@@ -10,6 +10,7 @@ The following is the complete list of issues addressed in this release.
 
 &nbsp;
 
+* [64](https://github.com/hasii2011/PyGitIssue2Todoist/issues/64) Fix Mini Help window 
 * [63](https://github.com/hasii2011/PyGitIssue2Todoist/issues/63) Update documentation 📝 
 * [62](https://github.com/hasii2011/PyGitIssue2Todoist/issues/62) Prototype Alternate Todoist Task Creation Methods 
 * [61](https://github.com/hasii2011/PyGitIssue2Todoist/issues/61) Prototype Fast Get All My Issues 
