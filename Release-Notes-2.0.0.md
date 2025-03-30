@@ -4,7 +4,7 @@ Yet another long lag time between releases (June 2024).  I had wanted to update 
 
 What inspired this was a pull request that asked for a new way to organize todoist tasks.  The author contacted me and I reviewed the PR and suggested some changes.  I did not hear from him so I restructured the code to make it easier in the future to add new todoist task organization strategies.
 
-The big update then is that I updated `PyGitIssue2Todoist` with a new task organization strategy, called *All Issues Assigned to User*.  Developers can choose to include all their issues across repositories in a single sweep.  See the updated documenation [here](https://github.com/hasii2011/PyGitIssue2Todoist/wiki/How-to-use-PyGitIssue2Todoist).
+The big update is that I updated `PyGitIssue2Todoist` with a new task organization strategy, called *All Issues Assigned to User*.  Developers can choose to include all their issues across repositories in a single sweep.  See the updated documenation [here](https://github.com/hasii2011/PyGitIssue2Todoist/wiki/How-to-use-PyGitIssue2Todoist).
 
 The following is the complete list of issues addressed in this release.
 
